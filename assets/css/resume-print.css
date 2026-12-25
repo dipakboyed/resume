@@ -14,7 +14,7 @@
 
 @page {
   size: Letter;
-  margin: 0.5in 0.58in;
+  margin: 0.4in 0.58in;
 }
 
 html {
@@ -23,7 +23,7 @@ html {
   font-size: 10pt;
   font-variant-ligatures: none;
   hyphens: none;
-  line-height: 1.25;
+  line-height: 1.2;
 }
 
 body {
@@ -126,8 +126,8 @@ li {
   margin-left: 0;
 }
 
-.certifications {
-  margin-top: 3pt;
+.certifications-list {
+  margin-bottom: 4pt;
 }
 
 h2,

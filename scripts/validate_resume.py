@@ -16,11 +16,12 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "_data" / "resume.yml"
 SCHEMA_PATH = ROOT / "schema" / "resume.schema.json"
 REQUIRED_HEADINGS = (
-    "Executive Summary",
-    "Core Skills",
+    "Professional Summary",
+    "Skills",
     "Professional Experience",
-    "Education and Certifications",
-    "Patents and Selected Publication",
+    "Education",
+    "Certifications",
+    "Patents and Publications",
 )
 FORBIDDEN_CODEPOINTS = tuple(chr(value) for value in range(0xFB00, 0xFB07)) + ("\u00ad", "\ufffd")
 
@@ -158,7 +159,11 @@ def validate_extracted_text(data: dict[str, Any], text: str, extractor: str) -> 
         missing_text = "\n".join(f"- {value}" for value in missing)
         raise ValueError(f"{extractor} omitted canonical resume text:\n{missing_text}")
 
-    positions = [normalized_text.find(normalize(heading)) for heading in REQUIRED_HEADINGS]
+    normalized_lines = [normalize(line) for line in text.splitlines()]
+    positions = [
+        normalized_lines.index(normalize(heading)) if normalize(heading) in normalized_lines else -1
+        for heading in REQUIRED_HEADINGS
+    ]
     if any(position < 0 for position in positions) or positions != sorted(positions):
         raise ValueError(f"{extractor} section headings are missing or appear out of order.")
 
