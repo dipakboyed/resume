@@ -1,20 +1,26 @@
 name: Dipak Boyed
 headline: Engineering Leader | AI Platforms | Enterprise Cloud
 contacts:
+  - label: diboyed@gmail.com
+    url: mailto:diboyed@gmail.com
+  - label: 512-751-1774
+    url: tel:5127511774
   - label: github.com/dipakboyed
     url: https://github.com/dipakboyed
   - label: dipakboyed.github.io/resume
     url: https://dipakboyed.github.io/resume/
 summary: >-
-  Data-driven engineering leader with experience at Microsoft and Amazon.
-  Scales multidisciplinary teams and delivers AI platforms, enterprise cloud
-  services, distributed systems, and developer tools for millions of users.
+  Engineering leader with 20+ years at Microsoft and Amazon. Built
+  multidisciplinary teams and delivered AI platforms, enterprise cloud
+  services, and distributed systems. Led organizations of 100+ engineers and
+  vendors, improved cost and operational performance, and supported products
+  with over 100 million monthly users.
 skills:
   - category: Leadership
     details: Global engineering organizations, executive communication, cross-functional delivery, vendor and budget ownership
-  - category: AI and platforms
+  - category: AI and Platforms
     details: Agentic AI, LLM integration, Microsoft Agent Framework, Foundry, Dynamics 365, Dataverse, PowerFx
-  - category: Cloud and data
+  - category: Cloud and Data
     details: Azure, AWS, SAP, Oracle, microservices, resiliency, Kusto, Azure Data Factory, Synapse, ETL
   - category: Engineering
     details: C#, Java, C++, Python, TypeScript, React, APIs, infrastructure as code, CI/CD, Playwright, Jest
@@ -38,8 +44,8 @@ experience:
     dates: March 2024 - August 2025
     bullets:
       - Directed five platform teams with over 100 engineers, site reliability engineers, and 200 vendors across Azure, Microsoft 365, and Nuance.
-      - Migrated the SAP platform to S/4HANA and RISE, and modernized ERP data pipelines for the Finance Data Lake.
       - Reduced annual Azure spend by 30% for a transaction platform that processes over $6 billion in invoices with 99.99% reliability.
+      - Migrated the SAP platform to S/4HANA and RISE, and modernized ERP data pipelines for the Finance Data Lake.
       - Simplified Azure enterprise commitment contracts that support $80 billion in new commitments each year.
       - Launched anomaly detection across SAP service lines and reduced time to detect by 75%.
   - title: Group Engineering Manager

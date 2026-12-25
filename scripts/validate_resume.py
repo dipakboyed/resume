@@ -16,11 +16,12 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "_data" / "resume.yml"
 SCHEMA_PATH = ROOT / "schema" / "resume.schema.json"
 REQUIRED_HEADINGS = (
-    "Executive Summary",
-    "Core Skills",
+    "Professional Summary",
+    "Skills",
     "Professional Experience",
-    "Education and Certifications",
-    "Patents and Selected Publication",
+    "Education",
+    "Certifications",
+    "Patents and Publications",
 )
 FORBIDDEN_CODEPOINTS = tuple(chr(value) for value in range(0xFB00, 0xFB07)) + ("\u00ad", "\ufffd")
 

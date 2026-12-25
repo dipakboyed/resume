@@ -16,18 +16,18 @@
 
   <section aria-labelledby="summary-heading">
     {% if include.document_heading %}
-    <h2 id="summary-heading">Executive Summary</h2>
+    <h2 id="summary-heading">Professional Summary</h2>
     {% else %}
-    <h3 id="summary-heading">Executive Summary</h3>
+    <h3 id="summary-heading">Professional Summary</h3>
     {% endif %}
     <p>{{ resume.summary | escape }}</p>
   </section>
 
   <section aria-labelledby="skills-heading">
     {% if include.document_heading %}
-    <h2 id="skills-heading">Core Skills</h2>
+    <h2 id="skills-heading">Skills</h2>
     {% else %}
-    <h3 id="skills-heading">Core Skills</h3>
+    <h3 id="skills-heading">Skills</h3>
     {% endif %}
     <dl class="skills-list">
       {% for skill in resume.skills %}
@@ -70,9 +70,9 @@
 
   <section aria-labelledby="education-heading">
     {% if include.document_heading %}
-    <h2 id="education-heading">Education and Certifications</h2>
+    <h2 id="education-heading">Education</h2>
     {% else %}
-    <h3 id="education-heading">Education and Certifications</h3>
+    <h3 id="education-heading">Education</h3>
     {% endif %}
     <ul class="education-list">
       {% for education in resume.education %}
@@ -85,19 +85,26 @@
       </li>
       {% endfor %}
     </ul>
-    <p class="certifications">
-      <strong>Selected certifications:</strong>
+  </section>
+
+  <section aria-labelledby="certifications-heading">
+    {% if include.document_heading %}
+    <h2 id="certifications-heading">Certifications</h2>
+    {% else %}
+    <h3 id="certifications-heading">Certifications</h3>
+    {% endif %}
+    <ul class="certifications-list">
       {% for certification in resume.certifications %}
-        {{ certification.name | escape }}, {{ certification.year }}{% unless forloop.last %};{% endunless %}
+      <li>{{ certification.name | escape }} ({{ certification.year }})</li>
       {% endfor %}
-    </p>
+    </ul>
   </section>
 
   <section aria-labelledby="publications-heading">
     {% if include.document_heading %}
-    <h2 id="publications-heading">Patents and Selected Publication</h2>
+    <h2 id="publications-heading">Patents and Publications</h2>
     {% else %}
-    <h3 id="publications-heading">Patents and Selected Publication</h3>
+    <h3 id="publications-heading">Patents and Publications</h3>
     {% endif %}
     <ul>
       {% for publication in resume.publications %}
